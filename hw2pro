@@ -1,0 +1,22 @@
+class Item:
+    def __init__(self, name, qty):
+        self.name = name
+        self.qty = qty
+        print(f"Created {self.name} ({self.qty})")
+
+    def add(self, count):
+        self.qty += count
+        print(f"Added {count}. Total: {self.qty}")
+
+    def sell(self, count):
+        self.qty -= count
+        print(f"Sold {count}. Remaining: {self.qty}")
+
+
+lure = Item("Crankbait Lures", 75)
+line = Item("50lb Braided Line", 10)
+
+lure.add(100)
+line.sell(5)
+lure.sell(50)
+line.sell(10)
